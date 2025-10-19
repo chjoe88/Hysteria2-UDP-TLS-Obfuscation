@@ -32,9 +32,31 @@ https://github.com/MHSanaei/3x-ui
 * 支持通过面板中提供的不同项目更改配置。
 * 支持从面板导出/导入数据库
 
+### 1.3  更新操作(Debian/Ubuntu) 
+(若没有root权限，输入代码获取管理员权限sudo -i
 
+Debian/Ubuntu系统输入指令更更新系统及相关组件： 
 
+apt update -y && apt install -y curl socat wget
+或
+sudo apt update -y && apt install -y curl socat wget  # 更新系统并安装常用网络工具
 
+#### （拓展：突发情况时使用）
+```
+sudo apt update -y && apt install -y curl socat wget # 更新软件包列表，并安装常用网络工具（curl、socat、wget
+```
+```
+sudo apt install -y ufw  # 安装防火墙管理工具 UFW（Uncomplicated Firewall）
+```
+```
+sudo ufw allow 37702/tcp  # 允许 TCP 协议的 37702 端口通过防火墙
+```
+```
+sudo ufw enable  # 启用防火墙（会自动保存设置）
+```
+```
+sudo ufw status verbose  # 查看当前防火墙状态及已开放的端口
+```
 
 ## 二、安装3x-ui
 
@@ -91,7 +113,7 @@ lsmod | grep bbr
 Linux/macOS安装脚本：
 
 ```
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/mhsanaei/3x-ui/master/install.sh)
 ```
 
 在运行脚本以后，会提示你
