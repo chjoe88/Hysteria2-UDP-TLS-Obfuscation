@@ -1,6 +1,6 @@
 # 3X-ui 项目
 
-
+<br>
 
 ## 一、3x-ui源作者项目地址（伊朗作者）：
 
@@ -57,6 +57,7 @@ sudo ufw enable  # 启用防火墙（会自动保存设置）
 ```
 sudo ufw status verbose  # 查看当前防火墙状态及已开放的端口
 ```
+<br>
 
 ## 二、安装3x-ui
 
@@ -220,7 +221,7 @@ Press enter to return to the main menu:
 
 最上方会**提示你此连接不安全**。在**激活 TLS 进行数据保护之前，请勿输入敏感信息**。这里不用管，后续到了配置代理的时候在选择。主界面会显示一些信息：x-ui版本/IP地址/xray版本切换/瞬时网络流量/总共用了多少流量/连接数等等，方便查看。
 
-
+<br>
 
 ## 三、使用
 
@@ -270,7 +271,7 @@ Android（v2rayNG）：https://github.com/2dust/v2rayNG
 
 IOS（shadowrocket）：https://apps.apple.com/app/shadowrocket/id932747118
 
-
+<br>
 
 ## 四、3x-ui特色
 
@@ -289,6 +290,8 @@ IOS（shadowrocket）：https://apps.apple.com/app/shadowrocket/id932747118
 - 设置路由规则。
 - 设置出站规则，这里可以配置链式代理。
 - 负载均衡等。
+
+<br>
 
 ## 五、关于ssl证书
 
